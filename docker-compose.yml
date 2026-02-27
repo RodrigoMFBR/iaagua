@@ -1,0 +1,19 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: .devcontainer/Dockerfile
+    volumes:
+     - .:/workspaces/iaagua:cached
+    network_mode: service:db # Opcional: compartilha rede com o banco
+    # Este comando mantém o container vivo para o VSCode se conectar
+    command: sleep infinity 
+
+  db:
+    image: postgres:15
+    environment:
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: adm123
+      POSTGRES_DB: dbagua
+    ports:
+      - "5432:5432"
