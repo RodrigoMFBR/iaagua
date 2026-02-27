@@ -10,6 +10,7 @@
         "vmware.vscode-spring-boot-dashboard",
         "vscjava.vscode-spring-boot-extension-pack",
         "vscjava.vscode-java-dependency",
+        "gabrielbb.vscode-lombok",
         "ms-azuretools.vscode-docker",
         "ckotzb.vscode-errorhandler"
       ]
